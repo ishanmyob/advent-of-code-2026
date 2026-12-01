@@ -1,0 +1,22 @@
+.gitignore
+  h_6569e12f788281 1-2
+day01/Cargo.lock
+  h_6569e12f788281 1-7
+day01/Cargo.toml
+  h_6569e12f788281 1-6
+day01/src/main.rs
+  h_6569e12f788281 1-63
+day01/test.txt
+  h_6569e12f788281 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e63e49fa0b82242fcb419360e66373bd9976c576",
+  "prompts": {},
+  "humans": {
+    "h_6569e12f788281": {
+      "author": "Ishan Zuaim <ishan.zuaim@myob.com>"
+    }
+  }
+}
