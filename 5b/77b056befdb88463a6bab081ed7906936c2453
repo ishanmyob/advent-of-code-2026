@@ -1,0 +1,25 @@
+day02/Cargo.lock
+  s_1ecbe2744b182b::t_29e60ce5687643 1-7
+day02/Cargo.toml
+  s_1ecbe2744b182b::t_83b8aea31d09b6 1-11
+day02/src/main.rs
+  s_1ecbe2744b182b::t_ed668bd60f3d94 1-85
+day02/test.txt
+  s_1ecbe2744b182b::t_f5b4b73fbc7839 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5b77b056befdb88463a6bab081ed7906936c2453",
+  "prompts": {},
+  "sessions": {
+    "s_1ecbe2744b182b": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "b3c02745-8918-43d0-a38a-8a7a9bf18731",
+        "model": "auto"
+      },
+      "human_author": "Ishan Zuaim <ishan.zuaim@myob.com>"
+    }
+  }
+}
