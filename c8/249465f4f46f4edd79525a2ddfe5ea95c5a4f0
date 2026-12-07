@@ -1,0 +1,28 @@
+day06/Cargo.lock
+  h_6569e12f788281 1-7
+day06/Cargo.toml
+  h_6569e12f788281 1-11
+day06/src/main.rs
+  h_6569e12f788281 1-132
+day06/test.txt
+  h_6569e12f788281 1-7
+day07/Cargo.lock
+  h_6569e12f788281 1-7
+day07/Cargo.toml
+  h_6569e12f788281 1-11
+day07/src/main.rs
+  h_6569e12f788281 1-197
+day07/test.txt
+  h_6569e12f788281 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c8249465f4f46f4edd79525a2ddfe5ea95c5a4f0",
+  "prompts": {},
+  "humans": {
+    "h_6569e12f788281": {
+      "author": "Ishan Zuaim <ishan.zuaim@myob.com>"
+    }
+  }
+}
