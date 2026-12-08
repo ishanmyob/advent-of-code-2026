@@ -1,0 +1,20 @@
+day08/Cargo.lock
+  h_6569e12f788281 1-7
+day08/Cargo.toml
+  h_6569e12f788281 1-11
+day08/src/main.rs
+  h_6569e12f788281 1-58
+day08/test.txt
+  h_6569e12f788281 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f07e6a1e8c77566c912cb4c6c50026015e9037d6",
+  "prompts": {},
+  "humans": {
+    "h_6569e12f788281": {
+      "author": "Ishan Zuaim <ishan.zuaim@myob.com>"
+    }
+  }
+}
